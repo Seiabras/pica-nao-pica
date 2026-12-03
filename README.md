@@ -122,3 +122,8 @@ com a espécie conferida, e o crédito aparece em cada ficha (`img/bichos/credit
 porque não há foto de campo com identificação segura. A interface ganhou a abertura com quatro bichos e a resposta,
 o catálogo com miniaturas e os filtros recolhidos no celular, e a ficha com a foto ao lado do nome no computador. As
 páginas “Posso criar?” e “Teste rápido” voltaram a ter link em português.
+
+## Licença
+
+PolyForm Noncommercial 1.0.0 (`LICENSE.md`): o código pode ser lido, estudado e alterado para fins não comerciais;
+uso comercial só com autorização por escrito.
